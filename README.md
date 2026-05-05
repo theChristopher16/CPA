@@ -77,3 +77,17 @@ Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protrac
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+
+<!-- repository-organization-2026-05-05 -->
+
+## Repository organization
+
+This repository has been cataloged and linked into Christopher's Obsidian/GitHub repository index.
+
+- Category: **Legacy / cold storage candidates**
+- Activity status: **cold**
+- Code map: [`docs/CODEMAP.md`](docs/CODEMAP.md)
+- Repository status: [`docs/REPOSITORY_STATUS.md`](docs/REPOSITORY_STATUS.md)
+- Central index: <https://github.com/theChristopher16/github-repository-index>
+
+Preservation rule: do not delete historical code without explicit approval and verified backup.
